@@ -18,7 +18,7 @@ export { Prisma }
 export * as $Enums from './enums'
 export * from './enums';
 /**
- * Model User
+ * Model Product
  * 
  */
-export type User = Prisma.UserModel
+export type Product = Prisma.ProductModel
