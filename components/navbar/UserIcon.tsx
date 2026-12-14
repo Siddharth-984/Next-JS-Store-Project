@@ -10,6 +10,8 @@ const UserIcon = async () => {
   if (profileImage) {
     return (
       <Image
+        width={100}
+        height={100}
         src={profileImage}
         alt="user-profile"
         className="w-6 h-6 rounded-full object-cover"

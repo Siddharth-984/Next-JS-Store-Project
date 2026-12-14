@@ -13,6 +13,7 @@ import { links } from "@/utils/links";
 import UserIcon from "./UserIcon";
 import { Suspense } from "react";
 import { Show, SignInButton, SignUpButton } from "@clerk/nextjs";
+import SignOutLink from "./SignOutLink";
 
 function LinksDropdown() {
   return (
@@ -22,8 +23,8 @@ function LinksDropdown() {
           render={
             <Button
               variant="outline"
-              size="icon"
               aria-label="Open navigation menu"
+              className="flex gap-4 max-w-25"
             >
               <LuAlignLeft className="w-6 h-6" />
               <UserIcon />
@@ -54,6 +55,10 @@ function LinksDropdown() {
                 </DropdownMenuItem>
               );
             })}
+            <DropdownMenuSeparator />
+            <DropdownMenuItem>
+              <SignOutLink />
+            </DropdownMenuItem>
           </Show>
         </DropdownMenuContent>
       </DropdownMenu>
